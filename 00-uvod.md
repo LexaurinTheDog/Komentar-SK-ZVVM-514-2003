@@ -38,7 +38,7 @@ Spolu 35 jednotiek v 2 kapitolách.
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a citované bez skracovania; integrita zdroja je overená kontrolným súčtom SHA-256. Výklad vychádza zo samotného textu zákona, jeho systematiky a vnútorných odkazov a nevyužíva komerčné právne databázy. **Judikatúra nie je súčasťou tejto verzie.** Iné predpisy sa spomínajú len tak, ako ich uvádza zákon alebo jeho poznámky pod čiarou; poznámky pod čiarou nie sú normatívnou súčasťou textu a niektoré z nich odkazujú na predpisy v historickom znení, preto je pri ich použití vhodné overiť aktuálny stav. Príklady sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a citované bez skracovania; integrita zdroja je overená kontrolným súčtom SHA-256. Výklad vychádza zo samotného textu zákona, jeho systematiky a vnútorných odkazov a nevyužíva komerčné právne databázy. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné predpisy sa spomínajú len tak, ako ich uvádza zákon alebo jeho poznámky pod čiarou; poznámky pod čiarou nie sú normatívnou súčasťou textu a niektoré z nich odkazujú na predpisy v historickom znení, preto je pri ich použití vhodné overiť aktuálny stav. Príklady sú fiktívne.
 
 ## Licencia
 

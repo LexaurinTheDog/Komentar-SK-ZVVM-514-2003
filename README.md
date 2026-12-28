@@ -19,7 +19,11 @@ Prehľad kapitol je v [INDEX.md](INDEX.md). Systematika zákona, členenie komen
 
 ## Metóda
 
-Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (Ministerstvo spravodlivosti Slovenskej republiky) — konsolidované znenie účinné od 30. 6. 2025; integrita stiahnutého zdroja je zaznamenaná kontrolným súčtom SHA-256. Znenie sa necituje skrátene ani s elipsami a poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a vnútorných odkazov a nevyužíva komerčné právne databázy. **Judikatúra nie je súčasťou tejto verzie** komentára; iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou. Príklady v komentári sú fiktívne a slúžia len na ilustráciu.
+Doslovné znenie predpisu bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (Ministerstvo spravodlivosti Slovenskej republiky) — konsolidované znenie účinné od 30. 6. 2025; integrita stiahnutého zdroja je zaznamenaná kontrolným súčtom SHA-256. Znenie sa necituje skrátene ani s elipsami a poznámky pod čiarou sa uvádzajú tak, ako ich obsahuje zdroj. Výklad vychádza zo samotného textu zákona, jeho systematiky a vnútorných odkazov a nevyužíva komerčné právne databázy. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára; iné predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon alebo jeho poznámky pod čiarou. Príklady v komentári sú fiktívne a slúžia len na ilustráciu.
+
+## Judikatúra
+
+Ku komentovaným ustanoveniam je doplnený výber judikatúry z miestnych zdrojov (rozhodnutia Najvyššieho súdu SR a Najvyššieho správneho súdu SR): spisová značka, dátum, odkaz na plný text a doslovná citácia z odôvodnenia. Prehľad všetkých citovaných rozhodnutí: [judikatura/README.md](judikatura/README.md). Právne zásady a judikatúrne tézy podľa ustanovení: [ZASADY.md](ZASADY.md).
 
 ## Licencia a výhrada
 

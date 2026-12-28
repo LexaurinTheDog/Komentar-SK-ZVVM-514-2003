@@ -22,6 +22,13 @@ Ustanovenie otvára štvrtú časť zákona so spoločnými ustanoveniami a zav�
 
 **Odsek 2** zakladá povinnosť nepríslušného orgánu žiadosť **bezodkladne postúpiť** príslušnému orgánu a upovedomiť poškodeného, pričom účinky podania zostávajú zachované. Pravidlo zodpovedá § 4 ods. 3 a má praktický význam pre plynutie premlčacej lehoty, ktorá počas predbežného prerokovania neplynie (§ 19 ods. 3).
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [8Cdo/13/2024](https://obcan.justice.sk/content/public/item/bec64321-a58c-499c-a139-99c61c843fd3) — 19. 3. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-8Cdo-13-2024.md)
+  > „Pokiaľ odvolací súd konštatoval nedostatok právomoci a konanie zastavil tak v zmysle § 10 ods.1 CSP mal súčasne vec postúpiť príslušnému orgánu verejnej správy do právomoci, ktorého vec patrí.“
+  >
+  > „Dovolací súd poukazuje na to, že ak bol zistený nedostatok právomoci súdu konať na základe podania označeného ako žaloba, potom je nevyhnutné toto podanie považovať podľa obsahu za žiadosť v zmysle § 15 ods. 2 zákona č. 514/2003 Z.z., pričom účinky jej podania dňa 29. marca 2021 zostávajú zachované v zmysle § 15 ods.2, druhá veta zákona č. 514/2003 Z.z. Táto žiadosť časovo predchádzala žiadosti, ktorá bola podaná v priebehu súdneho konania. V prípade postúpenia veci sa príslušný správny orgán musí ňou zaoberať.“
+
 ### § 16
 
 **Znenie predpisu:**
@@ -49,6 +56,15 @@ Ustanovenie upravuje **náležitosti žiadosti** a **priebeh a výsledok predbe�
 **Odsek 5** ukladá každému povinnosť bezodplatne poskytnúť príslušnému orgánu súčinnosť potrebnú na predbežné prerokovanie v lehote ním určenej. Povinnosť dopadá aj na iné orgány verejnej moci, ktoré disponujú spismi alebo informáciami potrebnými na posúdenie nároku.
 
 Príklad: Poškodený žiada 10 000 eur za prieťahy v konaní ako nemajetkovú ujmu. Orgán do šiestich mesiacov vyplatí 2 000 eur. Na súde sa poškodený môže domáhať zvyšných 8 000 eur s úrokom z omeškania najskôr od uplynutia šiestich mesiacov; ak by v žalobe požadoval aj náhradu ušlého zisku, ktorý v žiadosti neuplatnil, v tejto časti by nebola splnená podmienka predbežného prerokovania.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Cdo/77/2023](https://obcan.justice.sk/content/public/item/b1a503f3-c9a9-4df0-a725-0575434e94dc) — 25. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-77-2023.md)
+  > „Ústavný súd vo vyššie cit. náleze uviedol, že právna úprava v § 16 ods. 4 zákona č. 514/2003 Z. z. účinná od 1. januára 2013 síce ustanovuje, že príslušný orgán je v omeškaní najskôr dňom oznámenia, že nárok na náhradu škody neuspokojí, alebo uplynutím šesťmesačnej lehoty na predbežné prerokovanie nároku, avšak táto úprava sa nevzťahuje na nároky, ktoré už vznikli. Ide o osobitnú hmotnoprávnu úpravu omeškania v prípade nároku na náhradu škody spôsobenú pri výkone verejnej moci, ktorá sa vzťahuje na úroky z omeškania, ktoré vznikli v čase účinnosti tejto normy.“
+  *Poznámka:* Pasáž sa týka časovej pôsobnosti § 16 ods. 4 (nároky vzniknuté pred 1. 1. 2013).
+- *NS SR* [4Cdo/257/2019](https://www.nsud.sk/data/att/ed6/515386.abdb2e.pdf) — 26. 2. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-257-2019.md)
+  > „Z uvedeného je preto možné ďalej vyvodiť, že k vzniku omeškania s plnením nemajetkovej ujmy nedochádza márnym uplynutím lehoty ustanovenej v rozhodnutí súdu, ale už márnym uplynutím šesťmesačnej lehoty na plnenie podľa § 16 ods. 1 zákona č. 514/2003 Z. z. Uvedený názor dovolacieho súdu je podporený aj novelou č. 412/2012 Z. z., ktorou bolo s účinnosťou od 1. januára 2013 ustanovenie § 16 ods. 4 zákona č. 514/2003 Z. z. zmenené tak, že podľa poslednej vety tohto ustanovenia, ak súd rozhodnutím o náhrade škody prizná poškodenému aj úrok z omeškania, lehota omeškania začína príslušnému orgánu plynúť najskôr dňom oznámenia, že neuspokojí nárok na náhradu škody alebo uplynutím šesťmesačnej lehoty na predbežné prerokovania nároku, ak súd neurčí začiatok jej plynutia neskôr.“
+  *Poznámka:* Odkaz na šesťmesačnú lehotu podľa § 16 ods. 1 zodpovedá zneniu pred novelou č. 412/2012 Z. z.; v aktuálnom znení § 16 ods. 1 upravuje náležitosti žiadosti.
 
 #### Spôsob a rozsah náhrady škody
 
@@ -88,6 +104,15 @@ Ustanovenie upravuje **rozsah náhrady**. Pre majetkovú škodu zakotvuje zásad
 
 Príklad: Ak bolo konanie o žalobe zbytočne predĺžené o niekoľko rokov a poškodený preukáže, že neistota ovplyvnila jeho podnikanie aj rodinný život, súd sa nemôže obmedziť na konštatovanie porušenia práva a priznáva peňažné zadosťučinenie podľa kritérií ods. 3, najviac však do limitu podľa ods. 4.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [5Cdo/47/2025](https://obcan.justice.sk/content/public/item/687b0bf2-d21c-4b5b-a97a-a53cb678a693) — 26. 2. 2026, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-47-2025.md)
+  > „Avšak rozhodnutie súdov v základnom konaní pri riešení otázky posudzovania primeranosti výšky náhrady nemajetkovej ujmy je v súlade s ustálenou praxou dovolacieho súdu, pričom v rozhodnutí najvyššieho súdu z 24. júla 2018 sp. zn. 3Cdo/19/2018 bolo konštatované: „12. V rozhodnutí z 27. apríla 2006 sp. zn. 4Cdo 171/2005 najvyšší súd konštatoval, že i keď je výška zadosťučinenia v peniazoch predmetom úvahy súdu, jeho úvaha sa musí opierať o celkom konkrétne a preskúmateľné hľadiská. Uplatnenie voľnej úvahy sa tak nesmie stať nepreskúmateľnou ľubovôľou súdu, vymykajúcou sa akejkoľvek kontrole.“
+- *NS SR* [6Cdo/183/2024](https://obcan.justice.sk/content/public/item/2bdd1a29-b930-4bbc-b29a-eef75d430e82) — 29. 1. 2026, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-183-2024.md)
+  > „ESĽP zdôraznil, že pri určovaní výšky náhrady za porušenie osobnostných práv musí byť zohľadnená výška náhrady, ktorá je priznávaná za telesné zranenia alebo ktorá je priznávaná obetiam násilných činov, pričom náhrada za porušenie iných osobnostných práv by nemala bez existencie závažných a dostatočných dôvodov prevyšovať maximálnu výšku náhrady priznávanú za telesné zranenia alebo násilné činy (napr. Iltalehti a Karhuvaara v. Fínsko).“
+  >
+  > „Ak aj odvolací súd pri rozhodovaní v zásade vychádzal z jasne definovaných kritérií pre určenie nemajetkovej ujmy vychádzajúcich z ustanovenia § 17 ods. 2 zákona č. 514/2003 Z. z., prípadne aj kritérií vyjadrených v náleze ústavného súdu z 24. januára 2017 sp. zn. III. ÚS 754/2016, a to povahy trestného stíhania, jeho dĺžky, dopadu trestného stíhania do osobnostnej sféry poškodeného, ako aj okolností, za ktorých k nemajetkovej ujme došlo, v kontexte celej jeho úvahy jeho závery nie sú dostatočne presvedčivé a preskúmateľné a zohľadňujúce judikatúru Európskeho súdu pre ľudské práva a rozhodovaciu prax súdov v iných obdobných veciach.“
+
 ### § 18
 
 **Znenie predpisu:**
@@ -109,6 +134,18 @@ Ustanovenie rozširuje náhradu škody o **trovy konania** a určuje, ktoré tro
 **Odsek 3** upresňuje, že trovy konania zahŕňajú aj **trovy právneho zastúpenia** — účelne vynaložené hotové výdavky a odmenu za zastupovanie určenú ako **tarifná odmena advokáta** (poznámka 9 odkazuje na § 9 až § 14 vyhlášky č. 655/2004 Z. z.). Zmluvná odmena dohodnutá nad tarifu sa teda nenahrádza. Druhá veta výslovne vylučuje **náklady na predbežné prerokovanie** nároku; náklady advokáta za spísanie žiadosti podľa § 15 a § 16 tak znáša poškodený.
 
 Treba rozlišovať trovy podľa § 18, ktoré sú súčasťou škody (vznikli v pôvodnom konaní), od trov samotného súdneho konania o náhradu škody, o ktorých rozhoduje súd podľa procesných predpisov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [4Cdo/145/2022](https://obcan.justice.sk/content/public/item/8434cdc0-f5bf-4549-9354-7dc6352c5514) — 25. 9. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-145-2022.md)
+  > „Dovolací súd je názoru, že pri rozhodovaní o nároku na náhradu škody ohľadne cestovného treba vychádzať z toho, že je to ujma, ktorá poškodenému vznikla tým, že bol nútený vynaložiť náklady (finančné prostriedky) na jeho prepravu na procesné úkony. Súd teda neposudzuje účelnosť trov vynaložených v súvislosti s obhajobou v trestnom konaní, ale posudzuje, o čo sa majetok poškodeného zmenšil v príčinnej súvislosti s vydaním nezákonného rozhodnutia alebo nesprávneho úradného postupu.“
+  >
+  > „Táto diametrálna rozdielnosť účelu a cieľa úpravy vylučuje možnosť použitia vyhlášky Ministerstva spravodlivosti SR č. 543/2005 Z. z. pri výpočte náhrady škody spôsobenej nezákonným rozhodnutím orgánu verejnej moci bez odkazu na túto vyhlášku v uvedenom zákone.“
+- *NS SR* [9Cdo/77/2023](https://obcan.justice.sk/content/public/item/b1a503f3-c9a9-4df0-a725-0575434e94dc) — 25. 9. 2024, uznesenie · [karta rozhodnutia](judikatura/NS-SR-9Cdo-77-2023.md)
+  > „Vymedzením pojmu „účelnosti“ sa najvyšší súd zaoberal už v uznesení 29. septembra 2015, sp. zn. 4MCdo/16/2014; uviedol, že je nevyhnuté ho chápať ako určitú poistku pred hradením nákladov nesúvisiacich s konaním, pred nadbytočnými či nadmernými nákladmi (napr. opakované uplatnenie náhrady za prevzatie a prípravu zastupovania, nepotrebné konzultácie s klientom atď.).“
+  >
+  > „Aj v okolnostiach prejednávanej veci sa dovolací súd stotožňuje s už skôr vyslovenými závermi, že štát nie je povinný znášať náklady v podobe neprimerane dohodnutých zmluvných odmien medzi advokátom a poškodeným (R 17/2018).“
+  *Poznámka:* Vec sa posudzovala podľa znenia § 18 účinného do 31. 12. 2012; aktuálne znenie výslovne určuje odmenu za zastupovanie ako tarifnú odmenu advokáta.
 
 #### Lehoty
 
@@ -133,6 +170,13 @@ Ustanovenie upravuje **premlčanie práva na náhradu škody** a kombinuje subje
 Príklad: Rozhodnutie spôsobujúce škodu bolo zrušené pre nezákonnosť a zrušujúce rozhodnutie bolo poškodenému doručené 1. marca. Poškodený podá žiadosť po uplynutí dvoch rokov a jedenástich mesiacov; orgán nereaguje. Lehota je stavená šesť mesiacov a po ich uplynutí zostáva poškodenému z troch rokov ešte jeden mesiac na podanie žaloby.
 
 Premlčanie sa podľa § 25 ods. 1 v ostatnom spravuje Občianskym zákonníkom; súd naň prihliada len na námietku.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [2Cdo/10/2018](https://www.nsud.sk/data/att/15f/682785.8d9ed7.pdf) — 21. 12. 2018, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Cdo-10-2018.md)
+  > „V zmysle § 19 ods. 1 zákona č. 514/2003 Z.z. je zrejmé, že subjektívna premlčacia lehota práva na náhradu škody spôsobenej pri výkone verejnej moci (bez ohľadu na to, či škoda bola spôsobená nezákonným rozhodnutím orgánu verejnej moci, alebo jeho nesprávnym úradným postupom) je trojročná a začína plynúť odo dňa, keď sa poškodený dozvedel o škode. V prípade, ak je podmienkou uplatnenia práva na náhradu škody zrušenie alebo zmena právoplatného rozhodnutia orgánu verejnej moci, plynie táto trojročná premlčacia lehota odo dňa doručenia (oznámenia) rozhodnutia príslušného orgánu, ktorým bolo zmenené alebo zrušené právoplatné rozhodnutie orgánu verejnej moci, ktorým bola spôsobená škoda“
+  >
+  > „Objektívna premlčacia lehota v prípade zodpovednosti za škodu spôsobenú rozhodnutím orgánu verejnej moci je desať rokov a začína plynúť odo dňa, keď bolo poškodenému doručené (oznámené) rozhodnutie, ktorým mu bola spôsobená škoda.“
 
 ### § 20
 
@@ -292,6 +336,11 @@ Ustanovenie obsahuje **všeobecné väzby** zákona na ostatný právny poriadok
 
 **Odsek 4** zveruje rozhodovanie sporov z právnych vzťahov podľa tohto zákona **súdom**, ak osobitný zákon neustanovuje inak. Ide o spory súkromnoprávnej povahy — žaloby poškodených proti štátu alebo územnej samospráve a regresné žaloby.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [8SžNSS/1/2023](https://obcan.justice.sk/content/public/item/749fa870-7fa2-4fef-b8c9-035453715bf0) — 27. 6. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-8SžNSS-1-2023.md)
+  > „Pokiaľ však ide o žalobu žalobkyne v rozsahu, v akom, žiada priznať náhradu škody proti Slovenskej republike, zastúpenej Ministerstvom spravodlivosti Slovenskej republiky, … Najvyšší správny súd Slovenskej republiky identifikoval, že hoci na jej prejednanie zjavne nemá vecnú príslušnosť (právomoc), vec by mohla patriť do vecnej príslušnosti civilného súdu v zmysle § 3 zákona č. 160/2015 Z. z. Civilný sporový poriadok v znení neskorších predpisov (Súdy prejednávajú a rozhodujú súkromnoprávne spory a iné súkromnoprávne veci, ak ich podľa zákona neprejednávajú a nerozhodujú iné orgány.) v spojení s § 25 ods. 4 zákona č. 514/2003 Z. z. o zodpovednosti za škodu spôsobenú pri výkone verejnej moci a o zmene niektorých zákonov v znení neskorších predpisov (Spory vzniknuté z právnych vzťahov upravených týmto zákonom rozhodujú súdy, ak osobitný zákon neustanovuje inak.).“
+
 ### § 26 — Ústredná evidencia
 
 **Znenie predpisu:**
@@ -350,6 +399,14 @@ Pri dlhodobom nesprávnom úradnom postupe, ktorý začal pred účinnosťou zá
 
 Vzťah k § 27b ods. 1, ktorý pre neskoršiu novelu stanovuje obdobné pravidlo s odkazom na predpisy účinné do 31. decembra 2008, je potrebné vykladať tak, že každé z ustanovení rieši iný časový prechod.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/137/2017](https://obcan.justice.sk/content/public/item/e928c66e-761e-4173-aba6-cc1106f484bc) — 22. 3. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-137-2017.md)
+  > „Naostatok, pokiaľ žalobca tvrdí, že v danom prípade nemali byť aplikované ustanovenia zákona č. 58/1969 Zb. dovolací súd uvádza, že súdy oboch inštancií považovali za rozhodujúcu okolnosť pre posúdenie opodstatnenosti žaloby vydanie rozhodnutia o väzbe (z 3. mája 2001). Vychádzajúc z ustanovení § 27 ods. 1 a 2 zákona č. 514/2003 Z.z., v zmysle ktorých „zodpovednosť za škodu spôsobenú rozhodnutiami, ktoré boli vydané pred nadobudnutím účinnosti tohto zákona a za škodu spôsobenú nesprávnym úradným postupom pred nadobudnutím účinnosti tohto zákona, sa spravuje doterajšími predpismi“ správne aplikovali ustanovenia zákona č. 58/1969 Zb.“
+  *Poznámka:* Pasáž je publikovaná ako R 63/2018.
+- *NS SR* [4Cdo/143/2022](https://obcan.justice.sk/content/public/item/ef83d6ea-a23d-4e59-bb8b-57eeac9f604f) — 25. 9. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-4Cdo-143-2022.md)
+  > „Keďže v preskúmavanej veci malo dôjsť k žalobkyňou tvrdenej škode nesprávnym postupom exekučného súdu v rokoch 1961-1962 a následným momentom zrealizovania dražby a rozdelením dražobnej kúpnej ceny v roku 1962, dovolací súd s ohľadom na znenie vyššie uvedených jednoznačných a nesporných ustanovení dospel k totožnému záveru ako odvolací súd, že v danom prípade nebolo možné aplikovať zákon č. 58/1969 Zb. (účinný od 1. júla 1969) a ani zákon č. 514/2003 Z. z. (účinný od 1. júla 2004).“
+
 ### § 27a — Prechodné ustanovenia k úpravám účinným od 1. januára 2009
 
 **Znenie predpisu:**
@@ -377,6 +434,11 @@ Prechodné ustanovenie sa vzťahuje na úpravy účinné od **1. januára 2009**
 **Odsek 1** ustanovuje, že zodpovednosť za škodu spôsobenú rozhodnutiami vydanými pred nadobudnutím účinnosti „tohto zákona“ a nesprávnym úradným postupom pred týmto dňom sa spravuje **predpismi účinnými do 31. decembra 2008**. Napriek formulácii „tohto zákona“ treba z nadpisu ustanovenia a z odkazu na dátum 31. decembra 2008 vyvodiť, že ide o prechod k zmenám účinným od 1. januára 2009: na rozhodnutia vydané a postupy uskutočnené pred týmto dňom sa uplatní znenie zákona účinné do 31. decembra 2008. Z hľadiska praxe to znamená, že pre posúdenie nároku je potrebné poznať nielen dátum rozhodnutia, ale aj znenie zákona v tom čase (s ohľadom na § 27 pri rozhodnutiach spred 1. júla 2004).
 
 **Odsek 2** upravuje **regres** pri náhradách škôd spôsobených pred 1. januárom 2009: ak ich štát uhradí, požaduje regres od povinných osôb **podľa tohto zákona**, teda podľa aktuálnej úpravy § 22. Výnimkou sú osoby, od ktorých by pred 1. januárom 2009 regresnú náhradu požadovať nemohol — tým zákon vylučuje retroaktívne rozšírenie okruhu regresne povinných osôb.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/54/2024](https://obcan.justice.sk/content/public/item/4f7ea4a1-74b2-4f72-9383-75f58a288f1e) — 25. 11. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-1Cdo-54-2024.md)
+  > „Podľa dovolacieho súdu je z rozsudkov súdov nižších inštancií, chápajúc ich vo vzájomnej komplexnosti a jednote zrejmé, že súdy mali za preukázané, že k škode nezákonným rozhodnutím o väzbe žalobcu došlo. V danom prípade nie je ani smerodatné či malo byť použité znenie ustanovenia § 17 zákona č. 514/2003 Z.z. v znení účinnom do 31. decembra 2008 alebo od 1. januára 2009 nakoľko tieto doplnením ustanovenia § 17 o nové odseky 3 až 5 zákona č. 514/2003 Z.z. došlo len k určeniu kritérií, ktoré súd v rámci rozhodovacej činnosti musí zohľadňovať“
 
 ### § 28 — Zrušovacie ustanovenie
 
