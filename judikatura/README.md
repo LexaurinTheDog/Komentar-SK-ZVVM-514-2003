@@ -9,8 +9,8 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 28 rozhodnutí,
 | NS SR | [1Cdo/201/2018](NS-SR-1Cdo-201-2018.md) | 30. 6. 2020 | rozsudok | § 1 | [NS-SR-1Cdo-201-2018.md](NS-SR-1Cdo-201-2018.md) |
 | NS SR | [1Cdo/54/2024](NS-SR-1Cdo-54-2024.md) | 25. 11. 2025 | uznesenie | § 27b | [NS-SR-1Cdo-54-2024.md](NS-SR-1Cdo-54-2024.md) |
 | NS SR | [2Cdo/10/2018](NS-SR-2Cdo-10-2018.md) | 21. 12. 2018 | uznesenie | § 19 | [NS-SR-2Cdo-10-2018.md](NS-SR-2Cdo-10-2018.md) |
-| NS SR | [2Cdo/116/2024](NS-SR-2Cdo-116-2024.md) | 29. 4. 2026 | rozsudok | § 3 | [NS-SR-2Cdo-116-2024.md](NS-SR-2Cdo-116-2024.md) |
-| NS SR | [3Cdo/116/2017](NS-SR-3Cdo-116-2017.md) | 29. 1. 2018 | rozsudok | § 4 | [NS-SR-3Cdo-116-2017.md](NS-SR-3Cdo-116-2017.md) |
+| NS SR | [2Cdo/116/2024](NS-SR-2Cdo-116-2024.md) | 29. 4. 2026 | rozsudok · **zrušený nálezom III. ÚS 447/2026** | § 3 | [NS-SR-2Cdo-116-2024.md](NS-SR-2Cdo-116-2024.md) |
+| NS SR | [3Cdo/116/2017](NS-SR-3Cdo-116-2017.md) | 29. 1. 2018 | uznesenie | § 4 | [NS-SR-3Cdo-116-2017.md](NS-SR-3Cdo-116-2017.md) |
 | NS SR | [3Cdo/137/2017](NS-SR-3Cdo-137-2017.md) | 22. 3. 2018 | rozsudok | § 27 | [NS-SR-3Cdo-137-2017.md](NS-SR-3Cdo-137-2017.md) |
 | NS SR | [4Cdo/143/2022](NS-SR-4Cdo-143-2022.md) | 25. 9. 2023 | rozsudok | § 27 | [NS-SR-4Cdo-143-2022.md](NS-SR-4Cdo-143-2022.md) |
 | NS SR | [4Cdo/145/2022](NS-SR-4Cdo-145-2022.md) | 25. 9. 2023 | uznesenie | § 18 | [NS-SR-4Cdo-145-2022.md](NS-SR-4Cdo-145-2022.md) |
@@ -21,11 +21,11 @@ Tento priečinok obsahuje rozhodnutia citované v komentári — 28 rozhodnutí,
 | NS SR | [5Cdo/165/2024](NS-SR-5Cdo-165-2024.md) | 27. 11. 2025 | rozsudok | § 2 | [NS-SR-5Cdo-165-2024.md](NS-SR-5Cdo-165-2024.md) |
 | NS SR | [5Cdo/47/2025](NS-SR-5Cdo-47-2025.md) | 26. 2. 2026 | rozsudok | § 17 | [NS-SR-5Cdo-47-2025.md](NS-SR-5Cdo-47-2025.md) |
 | NS SR | [6Cdo/183/2024](NS-SR-6Cdo-183-2024.md) | 29. 1. 2026 | uznesenie | § 17 | [NS-SR-6Cdo-183-2024.md](NS-SR-6Cdo-183-2024.md) |
-| NS SR | [6Cdo/87/2019](NS-SR-6Cdo-87-2019.md) | 24. 6. 2020 | rozsudok | § 4 | [NS-SR-6Cdo-87-2019.md](NS-SR-6Cdo-87-2019.md) |
+| NS SR | [6Cdo/87/2019](NS-SR-6Cdo-87-2019.md) | 24. 6. 2020 | uznesenie | § 4 | [NS-SR-6Cdo-87-2019.md](NS-SR-6Cdo-87-2019.md) |
 | NS SR | [7Sžsk/20/2020](NS-SR-7Sžsk-20-2020.md) | 29. 7. 2020 | uznesenie | § 5 | [NS-SR-7Sžsk-20-2020.md](NS-SR-7Sžsk-20-2020.md) |
 | NS SR | [8Cdo/123/2025](NS-SR-8Cdo-123-2025.md) | 29. 4. 2026 | uznesenie | § 6 | [NS-SR-8Cdo-123-2025.md](NS-SR-8Cdo-123-2025.md) |
 | NS SR | [8Cdo/13/2024](NS-SR-8Cdo-13-2024.md) | 19. 3. 2025 | uznesenie | § 15 | [NS-SR-8Cdo-13-2024.md](NS-SR-8Cdo-13-2024.md) |
-| NS SR | [8Cdo/134/2020](NS-SR-8Cdo-134-2020.md) | 30. 11. 2020 | rozsudok | § 8 | [NS-SR-8Cdo-134-2020.md](NS-SR-8Cdo-134-2020.md) |
+| NS SR | [8Cdo/134/2020](NS-SR-8Cdo-134-2020.md) | 30. 11. 2020 | uznesenie | § 8 | [NS-SR-8Cdo-134-2020.md](NS-SR-8Cdo-134-2020.md) |
 | NS SR | [8Cdo/139/2024](NS-SR-8Cdo-139-2024.md) | 4. 12. 2024 | uznesenie | § 6 | [NS-SR-8Cdo-139-2024.md](NS-SR-8Cdo-139-2024.md) |
 | NS SR | [8Cdo/71/2017](NS-SR-8Cdo-71-2017.md) | 18. 7. 2018 | rozsudok | § 9 | [NS-SR-8Cdo-71-2017.md](NS-SR-8Cdo-71-2017.md) |
 | NS SR | [9Cdo/161/2022](NS-SR-9Cdo-161-2022.md) | 23. 8. 2023 | uznesenie | § 8 | [NS-SR-9Cdo-161-2022.md](NS-SR-9Cdo-161-2022.md) |
