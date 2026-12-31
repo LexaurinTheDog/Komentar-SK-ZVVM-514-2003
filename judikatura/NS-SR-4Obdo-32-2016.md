@@ -16,7 +16,7 @@
 
 > „Odvolací súd teda v tomto ohľade zmätočne vychádzal z toho, že žalobca si v konkrétnom konaní uplatňuje náhradu škody spôsobenej nezákonným rozhodnutím (individuálnym právnym aktom), napriek tomu, že žalobca si v tomto konaní neuplatňuje nároky z nezákonného rozhodnutia (napr. rozhodnutia o vyrubení dane) alebo nesprávneho úradného postupu v zmysle ust. § 10 ods. 2 písm. a) a b) zákona č. 514/2003 Z. z., keďže vyššie uvedené protiústavné a nezákonné všeobecne záväzné nariadenia žalovaného nie sú rozhodnutiami (individuálnymi právnymi aktmi, ktoré upravujú postavenie konkrétnej fyzickej alebo právnickej osoby a ktoré sú výsledkom aplikácie práva) a ani nejde o výsledok nesprávneho úradného postupu, ohľadom ktorých by si žalobca mohol uplatňovať náhradu škody v zmysle ust. zákona č. 514/2003 Z. z..“
 
-*Poznámka:* Žalovaným bola obec; vec sa týkala škody spôsobenej jej všeobecne záväznými nariadeniami.
+*Poznámka:* V bode 7 sa reprodukuje argumentácia žalobcu v dovolaní (pozri body 5 až 12). Najvyšší súd považoval odôvodnenie rozhodnutí nižších súdov za dostatočné. Vecnú správnosť právneho posúdenia by mohol preskúmať len pri prípustnom dovolaní. Dovolanie odmietol ako neprípustné (body 35 až 40).
 
 ## Citované v komentári
 
